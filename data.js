@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 11. 30. 19:14:28)
+// 자동 등록 도구로 갱신한 파일 (2026. 11. 30. 19:15:15)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -21,7 +21,7 @@ window.SITE = {
         "tiktok": "https://link.coupang.com/a/i54dqINPBQ",
         "threads": "https://link.coupang.com/a/i54dthM3wW"
       },
-      "publish_at": "2026-12-05T18:00+09:00"
+      "publish_at": "2026-12-05T17:50+09:00"
     },
     {
       "no": 78,
