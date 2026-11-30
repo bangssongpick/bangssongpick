@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 11. 30. 19:15:15)
+// 자동 등록 도구로 갱신한 파일 (2026. 11. 30. 19:17:31)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -38,7 +38,7 @@ window.SITE = {
         "tiktok": "https://link.coupang.com/a/i2phNjG3DU",
         "threads": "https://link.coupang.com/a/i2phPyxEJM"
       },
-      "publish_at": "2026-12-04T18:00+09:00"
+      "publish_at": "2026-12-04T17:50+09:00"
     },
     {
       "no": 77,
@@ -55,7 +55,7 @@ window.SITE = {
         "tiktok": "https://link.coupang.com/a/i2pbhpbgaG",
         "threads": "https://link.coupang.com/a/i2pbjzilGK"
       },
-      "publish_at": "2026-12-03T18:00+09:00"
+      "publish_at": "2026-12-03T17:50+09:00"
     },
     {
       "no": 76,
@@ -72,7 +72,7 @@ window.SITE = {
         "tiktok": "https://link.coupang.com/a/i0GXqJGIPA",
         "threads": "https://link.coupang.com/a/i0GXs4o2iO"
       },
-      "publish_at": "2026-12-02T18:00+09:00"
+      "publish_at": "2026-12-02T17:50+09:00"
     },
     {
       "no": 75,
@@ -89,7 +89,7 @@ window.SITE = {
         "tiktok": "https://link.coupang.com/a/iX5U9k3ODs",
         "threads": "https://link.coupang.com/a/iX5VbB2BZA"
       },
-      "publish_at": "2026-12-01T18:00+09:00"
+      "publish_at": "2026-12-01T17:50+09:00"
     },
     {
       "no": 74,
