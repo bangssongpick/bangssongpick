@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 11. 28. 13:27:03)
+// 자동 등록 도구로 갱신한 파일 (2026. 11. 30. 19:14:28)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 79,
+      "name": "압축봉 허니콤 블라인드",
+      "cat": "생활",
+      "desc": "창틀에 압축봉을 끼워 다는 줄 없는 벌집 블라인드",
+      "img": "images/79.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/i54dfxlMQe",
+        "youtube": "https://link.coupang.com/a/i54diuvl7Y",
+        "instagram": "https://link.coupang.com/a/i54dkZ3SIC",
+        "facebook": "https://link.coupang.com/a/i54dnEV2FE",
+        "tiktok": "https://link.coupang.com/a/i54dqINPBQ",
+        "threads": "https://link.coupang.com/a/i54dthM3wW"
+      },
+      "publish_at": "2026-12-05T18:00+09:00"
+    },
     {
       "no": 78,
       "name": "뽀글이 퍼즐매트",
