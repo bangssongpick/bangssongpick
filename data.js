@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 11. 30. 19:17:31)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:04:21)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 80,
+      "name": "현관 자석 방풍커튼",
+      "cat": "생활",
+      "desc": "가운데로 드나들면 자석으로 닫히는 누빔 방풍커튼",
+      "img": "images/80.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/i7n6uQfiyy",
+        "youtube": "https://link.coupang.com/a/i7n6xn3GEe",
+        "instagram": "https://link.coupang.com/a/i7n6zZpk60",
+        "facebook": "https://link.coupang.com/a/i7n6CxGBk4",
+        "tiktok": "https://link.coupang.com/a/i7n6Fbz3Ke",
+        "threads": "https://link.coupang.com/a/i7n6HEaK8O"
+      },
+      "publish_at": "2026-12-06T17:50+09:00"
+    },
     {
       "no": 79,
       "name": "압축봉 허니콤 블라인드",
