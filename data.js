@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:06:09)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:07:07)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 83,
+      "name": "1인용 탄소 전기장판",
+      "cat": "생활",
+      "desc": "15시간 타이머가 있는 68.5x180cm 1인용 전기장판",
+      "img": "images/83.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/i7n6u5ReH6",
+        "youtube": "https://link.coupang.com/a/i7n6xHyl3s",
+        "instagram": "https://link.coupang.com/a/i7n6AfAtwG",
+        "facebook": "https://link.coupang.com/a/i7n6CPoDK0",
+        "tiktok": "https://link.coupang.com/a/i7n6Frl6rI",
+        "threads": "https://link.coupang.com/a/i7n6HNx6E8"
+      },
+      "publish_at": "2026-12-09T17:50+09:00"
+    },
     {
       "no": 82,
       "name": "5단 철제 선반",
