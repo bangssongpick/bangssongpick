@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:07:07)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:46:22)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 84,
+      "name": "무선 전동 유리창 청소기",
+      "cat": "청소",
+      "desc": "물을 뿌려 문지른 뒤 고무날로 물기를 빨아들이는 청소기",
+      "img": "images/84.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/i7slB5NS8q",
+        "youtube": "https://link.coupang.com/a/i7slEvXGWy",
+        "instagram": "https://link.coupang.com/a/i7slGQf9OK",
+        "facebook": "https://link.coupang.com/a/i7slJfgYSq",
+        "tiktok": "https://link.coupang.com/a/i7slLwfXXh",
+        "threads": "https://link.coupang.com/a/i7slNLIFoa"
+      },
+      "publish_at": "2026-12-10T17:50+09:00"
+    },
     {
       "no": 83,
       "name": "1인용 탄소 전기장판",
