@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:04:21)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:05:11)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 81,
+      "name": "스탠딩 헤어드라이어",
+      "cat": "뷰티",
+      "desc": "세워 두고 두 손으로 머리를 말리는 드라이기",
+      "img": "images/81.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/i7n6uWch3I",
+        "youtube": "https://link.coupang.com/a/i7n6xtQ9PE",
+        "instagram": "https://link.coupang.com/a/i7n6z4AzqS",
+        "facebook": "https://link.coupang.com/a/i7n6CDtuii",
+        "tiktok": "https://link.coupang.com/a/i7n6Fg2Tca",
+        "threads": "https://link.coupang.com/a/i7n6HHpP9E"
+      },
+      "publish_at": "2026-12-07T17:50+09:00"
+    },
     {
       "no": 80,
       "name": "현관 자석 방풍커튼",
