@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 13:59:42)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 17:23:06)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 89,
+      "name": "타포 미니 스마트 Wi-Fi 플러그",
+      "cat": "생활",
+      "desc": "폰으로 켜고 끄고 예약하는 와이파이 스마트 플러그 (2.4GHz 전용)",
+      "img": "images/89.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jhsu9b4k6C",
+        "youtube": "https://link.coupang.com/a/jhsvbuQzw4",
+        "instagram": "https://link.coupang.com/a/jhsvdPeTLg",
+        "facebook": "https://link.coupang.com/a/jhsvf7xqUe",
+        "tiktok": "https://link.coupang.com/a/jhsviGGTTM",
+        "threads": "https://link.coupang.com/a/jhsvlpLES4"
+      },
+      "publish_at": "2026-12-15T17:50+09:00"
+    },
     {
       "no": 88,
       "name": "길이조절 투명 팬트리 정리함",
