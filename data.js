@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 01. 13:46:22)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 13:56:41)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 85,
+      "name": "따수미 패브릭 난방텐트",
+      "cat": "생활",
+      "desc": "침대 위에 씌우고 지퍼 문으로 드나드는 바닥 없는 난방텐트",
+      "img": "images/85.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jhnRd3wizY",
+        "youtube": "https://link.coupang.com/a/jhnRgmucwe",
+        "instagram": "https://link.coupang.com/a/jhnRiLXzs4",
+        "facebook": "https://link.coupang.com/a/jhnRmgm9bo",
+        "tiktok": "https://link.coupang.com/a/jhnRovKb24",
+        "threads": "https://link.coupang.com/a/jhnRqQNdv2"
+      },
+      "publish_at": "2026-12-11T17:50+09:00"
+    },
     {
       "no": 84,
       "name": "무선 전동 유리창 청소기",
