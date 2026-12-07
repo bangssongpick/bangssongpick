@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 13:57:41)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 13:58:52)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 87,
+      "name": "거꾸로 쓰는 소스통",
+      "cat": "주방",
+      "desc": "거꾸로 세워 두고 몸통을 눌러 짜는 소스통",
+      "img": "images/87.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jhnRJzyVZ6",
+        "youtube": "https://link.coupang.com/a/jhnRLSUmGG",
+        "instagram": "https://link.coupang.com/a/jhnRN9EXTw",
+        "facebook": "https://link.coupang.com/a/jhnRQyCSSi",
+        "tiktok": "https://link.coupang.com/a/jhnRS8OzQW",
+        "threads": "https://link.coupang.com/a/jhnRVi9hh6"
+      },
+      "publish_at": "2026-12-13T17:50+09:00"
+    },
     {
       "no": 86,
       "name": "도어락 사생활보호 필름 2개입",
