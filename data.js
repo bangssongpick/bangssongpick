@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 13:58:52)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 13:59:42)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 88,
+      "name": "길이조절 투명 팬트리 정리함",
+      "cat": "정리·수납",
+      "desc": "밀고 당겨 길이를 맞추는 투명창 팬트리 정리함",
+      "img": "images/88.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jhnRYJVyCH",
+        "youtube": "https://link.coupang.com/a/jhnR00qZ0C",
+        "instagram": "https://link.coupang.com/a/jhnR3ibH8D",
+        "facebook": "https://link.coupang.com/a/jhnR5G8GvQ",
+        "tiktok": "https://link.coupang.com/a/jhnR71RFxA",
+        "threads": "https://link.coupang.com/a/jhnSahDbK8"
+      },
+      "publish_at": "2026-12-14T17:50+09:00"
+    },
     {
       "no": 87,
       "name": "거꾸로 쓰는 소스통",
