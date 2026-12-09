@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 15:02:45)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 16:23:20)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 93,
+      "name": "ANNIBER 초미니 무선 카플레이 동글",
+      "cat": "생활",
+      "desc": "유선 카플레이 차에 꽂아 쓰는 초미니 무선 카플레이·안드로이드 오토 2in1 동글",
+      "img": "images/93.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jkEuZx6ErQ",
+        "youtube": "https://link.coupang.com/a/jkEu1Qcfee",
+        "instagram": "https://link.coupang.com/a/jkEu32rHFc",
+        "facebook": "https://link.coupang.com/a/jkEu6natUa",
+        "tiktok": "https://link.coupang.com/a/jkEu8CO7TU",
+        "threads": "https://link.coupang.com/a/jkEvaPwgWO"
+      },
+      "publish_at": "2026-12-19T17:50+09:00"
+    },
     {
       "no": 92,
       "name": "퓨리위 로드 유막제거티슈",
