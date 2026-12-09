@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 07. 17:23:06)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 13:04:36)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 90,
+      "name": "글래드 프레스앤씰 매직랩",
+      "cat": "주방",
+      "desc": "그릇에 씌우고 눌러 붙이는 매직랩 (30cm x 21.6m)",
+      "img": "images/90.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jkEugSyskm",
+        "youtube": "https://link.coupang.com/a/jkEui53OVM",
+        "instagram": "https://link.coupang.com/a/jkEulrq5CK",
+        "facebook": "https://link.coupang.com/a/jkEunGwxmm",
+        "tiktok": "https://link.coupang.com/a/jkEupY8B2G",
+        "threads": "https://link.coupang.com/a/jkEur9fvP2"
+      },
+      "publish_at": "2026-12-16T17:50+09:00"
+    },
     {
       "no": 89,
       "name": "타포 미니 스마트 Wi-Fi 플러그",
