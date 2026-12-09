@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 16:23:20)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 10. 05:40:53)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 94,
+      "name": "조앤제이 초간편 방수 원단 패딩수선패치",
+      "cat": "생활",
+      "desc": "잘라서 붙이는 구멍난 패딩용 방수 원단 수선패치 세트",
+      "img": "images/94.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jlQykDI3BA",
+        "youtube": "https://link.coupang.com/a/jlQymLFfzg",
+        "instagram": "https://link.coupang.com/a/jlQyoTWkbk",
+        "facebook": "https://link.coupang.com/a/jlQyq4fSea",
+        "tiktok": "https://link.coupang.com/a/jlQythDJbo",
+        "threads": "https://link.coupang.com/a/jlQyvoYp6i"
+      },
+      "publish_at": "2026-12-20T17:50+09:00"
+    },
     {
       "no": 93,
       "name": "ANNIBER 초미니 무선 카플레이 동글",
