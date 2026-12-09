@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 13:04:36)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 13:58:08)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 91,
+      "name": "키친아트 에그찜기",
+      "cat": "주방",
+      "desc": "물 붓고 스위치만 누르는 1단 계란찜기 (7구, KA-7070)",
+      "img": "images/91.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jkEuvLuCA0",
+        "youtube": "https://link.coupang.com/a/jkEux002bQ",
+        "instagram": "https://link.coupang.com/a/jkEuAgPPVI",
+        "facebook": "https://link.coupang.com/a/jkEuCuUkw0",
+        "tiktok": "https://link.coupang.com/a/jkEuE1tsWG",
+        "threads": "https://link.coupang.com/a/jkEuHo2Xe0"
+      },
+      "publish_at": "2026-12-17T17:50+09:00"
+    },
     {
       "no": 90,
       "name": "글래드 프레스앤씰 매직랩",
