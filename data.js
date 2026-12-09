@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 13:58:08)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 09. 15:02:45)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 92,
+      "name": "퓨리위 로드 유막제거티슈",
+      "cat": "청소",
+      "desc": "앞유리 유막을 닦아 내는 야간안전 유막제거 티슈 (30매 XL)",
+      "img": "images/92.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jkEuKYr4Hk",
+        "youtube": "https://link.coupang.com/a/jkEuM9P0Zo",
+        "instagram": "https://link.coupang.com/a/jkEuPrwuZw",
+        "facebook": "https://link.coupang.com/a/jkEuRGiqfQ",
+        "tiktok": "https://link.coupang.com/a/jkEuTPHToa",
+        "threads": "https://link.coupang.com/a/jkEuVX8kJo"
+      },
+      "publish_at": "2026-12-18T17:50+09:00"
+    },
     {
       "no": 91,
       "name": "키친아트 에그찜기",
