@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 10. 05:40:53)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 11. 18:02:47)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 95,
+      "name": "토끼 발 씻는 매트",
+      "cat": "욕실",
+      "desc": "서서 발을 비비면 솔과 거품, 뒷면은 흡착판으로 고정하는 발 세척 매트",
+      "img": "images/95.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/joj3gOhFSu",
+        "youtube": "https://link.coupang.com/a/joj3ji492y",
+        "instagram": "https://link.coupang.com/a/joj3lxvje8",
+        "facebook": "https://link.coupang.com/a/joj3nMqwYm",
+        "tiktok": "https://link.coupang.com/a/joj3p8AF6O",
+        "threads": "https://link.coupang.com/a/joj3sIAlci"
+      },
+      "publish_at": "2026-12-21T17:50+09:00"
+    },
     {
       "no": 94,
       "name": "조앤제이 초간편 방수 원단 패딩수선패치",
