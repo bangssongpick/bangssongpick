@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 11. 18:02:47)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 15. 19:50:18)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 96,
+      "name": "수압상승 3단 샤워기 헤드",
+      "cat": "욕실",
+      "desc": "",
+      "img": "images/96.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/ju7kM2NkI1",
+        "youtube": "https://link.coupang.com/a/ju7kPj9zu8",
+        "instagram": "https://link.coupang.com/a/ju7kRyWxLo",
+        "facebook": "https://link.coupang.com/a/ju7kTOqpEG",
+        "tiktok": "https://link.coupang.com/a/ju7kWcLNEO",
+        "threads": "https://link.coupang.com/a/ju7kYzN02e"
+      },
+      "publish_at": "2026-12-22T17:50+09:00"
+    },
     {
       "no": 95,
       "name": "토끼 발 씻는 매트",
