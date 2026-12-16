@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 15. 19:50:18)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 16. 17:36:53)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 97,
+      "name": "스텐 전동 우유 거품기",
+      "cat": "주방",
+      "desc": "",
+      "img": "images/97.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jwCOv4kY8G",
+        "youtube": "https://link.coupang.com/a/jwCOymjg3E",
+        "instagram": "https://link.coupang.com/a/jwCOAQ56Jg",
+        "facebook": "https://link.coupang.com/a/jwCODiR3xk",
+        "tiktok": "https://link.coupang.com/a/jwCOFE8Vi0",
+        "threads": "https://link.coupang.com/a/jwCOHYulZA"
+      },
+      "publish_at": "2026-12-23T17:50+09:00"
+    },
     {
       "no": 96,
       "name": "수압상승 3단 샤워기 헤드",
