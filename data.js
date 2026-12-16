@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 16. 17:36:53)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 16. 17:37:53)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 98,
+      "name": "접이식 실리콘 깔때기",
+      "cat": "주방",
+      "desc": "",
+      "img": "images/98.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jwCOLW1tmu",
+        "youtube": "https://link.coupang.com/a/jwCOOx0SZM",
+        "instagram": "https://link.coupang.com/a/jwCOQO2FK8",
+        "facebook": "https://link.coupang.com/a/jwCOTqGJq0",
+        "tiktok": "https://link.coupang.com/a/jwCOVXOcPA",
+        "threads": "https://link.coupang.com/a/jwCOX7vg5Y"
+      },
+      "publish_at": "2026-12-24T17:50+09:00"
+    },
     {
       "no": 97,
       "name": "스텐 전동 우유 거품기",
