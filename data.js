@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 16. 17:37:53)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 16. 17:38:41)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 99,
+      "name": "무선 전동 마늘 다지기",
+      "cat": "주방",
+      "desc": "",
+      "img": "images/99.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jwCO16AAVg",
+        "youtube": "https://link.coupang.com/a/jwCO4fqRNs",
+        "instagram": "https://link.coupang.com/a/jwCO6oyJNI",
+        "facebook": "https://link.coupang.com/a/jwCO8ypHPg",
+        "tiktok": "https://link.coupang.com/a/jwCPaH6L5E",
+        "threads": "https://link.coupang.com/a/jwCPcT6SY0"
+      },
+      "publish_at": "2026-12-25T17:50+09:00"
+    },
     {
       "no": 98,
       "name": "접이식 실리콘 깔때기",
