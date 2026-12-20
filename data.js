@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 16. 17:38:41)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 21. 06:28:26)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 100,
+      "name": "충전식 손난로 보조배터리",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/100.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jD9mL6hHMa",
+        "youtube": "https://link.coupang.com/a/jD9mOify44",
+        "instagram": "https://link.coupang.com/a/jD9mQyB3jo",
+        "facebook": "https://link.coupang.com/a/jD9mSMOEQ8",
+        "tiktok": "https://link.coupang.com/a/jD9mUZwIns",
+        "threads": "https://link.coupang.com/a/jD9mXjmbEO"
+      },
+      "publish_at": "2026-12-26T17:50+09:00"
+    },
     {
       "no": 99,
       "name": "무선 전동 마늘 다지기",
