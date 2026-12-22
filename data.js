@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 22. 18:29:06)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 22. 21:46:11)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 103,
+      "name": "거꾸로 물방울 가습기",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/103.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jGRZEblEUS",
+        "youtube": "https://link.coupang.com/a/jGRZGNZOrQ",
+        "instagram": "https://link.coupang.com/a/jGRZI9dPR6",
+        "facebook": "https://link.coupang.com/a/jGRZLmThXo",
+        "tiktok": "https://link.coupang.com/a/jGRZNTZ6Rw",
+        "threads": "https://link.coupang.com/a/jGRZQbviNg"
+      },
+      "publish_at": "2026-12-29T17:50+09:00"
+    },
     {
       "no": 102,
       "name": "눈오리 집게 4개 세트",
