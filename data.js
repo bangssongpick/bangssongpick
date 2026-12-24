@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 22. 21:47:20)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 24. 18:14:23)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 105,
+      "name": "불꽃놀이 곰돌이 무드등",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/105.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jJW0QuKI0a",
+        "youtube": "https://link.coupang.com/a/jJW0SMjpe0",
+        "instagram": "https://link.coupang.com/a/jJW0VkDMkK",
+        "facebook": "https://link.coupang.com/a/jJW0XzdPiv",
+        "tiktok": "https://link.coupang.com/a/jJW00ox5oq",
+        "threads": "https://link.coupang.com/a/jJW02PmVKC"
+      },
+      "publish_at": "2026-12-31T17:50+09:00"
+    },
     {
       "no": 104,
       "name": "우주큐브 4종 세트",
