@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 25. 10:56:54)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 25. 18:03:54)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 107,
+      "name": "가시처럼 쌓이는 자석 모래시계",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/107.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jLA1YtFy3w",
+        "youtube": "https://link.coupang.com/a/jLA10MaclU",
+        "instagram": "https://link.coupang.com/a/jLA13jZaFM",
+        "facebook": "https://link.coupang.com/a/jLA15CN3ca",
+        "tiktok": "https://link.coupang.com/a/jLA1791a9Y",
+        "threads": "https://link.coupang.com/a/jLA2aAaYX6"
+      },
+      "publish_at": "2027-01-02T17:50+09:00"
+    },
     {
       "no": 106,
       "name": "움직이는 고양이 저금통",
