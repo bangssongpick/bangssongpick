@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 27. 14:18:05)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 28. 18:25:08)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 109,
+      "name": "저절로 섞이는 충전식 머그컵",
+      "cat": "주방",
+      "desc": "",
+      "img": "images/109.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jQBhRxzjjM",
+        "youtube": "https://link.coupang.com/a/jQBhTKXag0",
+        "instagram": "https://link.coupang.com/a/jQBhVYUdum",
+        "facebook": "https://link.coupang.com/a/jQBhYeD09s",
+        "tiktok": "https://link.coupang.com/a/jQBh0uAghg",
+        "threads": "https://link.coupang.com/a/jQBh2S2ti0"
+      },
+      "publish_at": "2027-01-04T17:50+09:00"
+    },
     {
       "no": 108,
       "name": "던지면 돌아오는 LED 플라잉볼",
