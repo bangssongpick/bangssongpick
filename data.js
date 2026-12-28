@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 28. 18:25:08)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 28. 19:22:53)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 110,
+      "name": "손끝 따라 번개 치는 플라즈마볼",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/110.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jQFmz9CxUW",
+        "youtube": "https://link.coupang.com/a/jQFmDb6chM",
+        "instagram": "https://link.coupang.com/a/jQFmFH7Jxk",
+        "facebook": "https://link.coupang.com/a/jQFmIiu51M",
+        "tiktok": "https://link.coupang.com/a/jQFmKERvYi",
+        "threads": "https://link.coupang.com/a/jQFmNBwvDg"
+      },
+      "publish_at": "2027-01-05T17:50+09:00"
+    },
     {
       "no": 109,
       "name": "저절로 섞이는 충전식 머그컵",
