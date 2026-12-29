@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 28. 19:22:53)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 29. 12:32:21)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 111,
+      "name": "받침 없이 뜨는 자기부상 지구본",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/111.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jRQRol8QNw",
+        "youtube": "https://link.coupang.com/a/jRQRqCqduC",
+        "instagram": "https://link.coupang.com/a/jRQRsQaPfg",
+        "facebook": "https://link.coupang.com/a/jRQRu4YFQO",
+        "tiktok": "https://link.coupang.com/a/jRQRxidQHs",
+        "threads": "https://link.coupang.com/a/jRQRzDTARM"
+      },
+      "publish_at": "2027-01-06T17:50+09:00"
+    },
     {
       "no": 110,
       "name": "손끝 따라 번개 치는 플라즈마볼",
