@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 29. 12:32:21)
+// 자동 등록 도구로 갱신한 파일 (2026. 12. 29. 13:26:23)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 112,
+      "name": "손잡이 돌리는 사과 껍질 필러",
+      "cat": "주방",
+      "desc": "",
+      "img": "images/112.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jRUlRahIfA",
+        "youtube": "https://link.coupang.com/a/jRUlTw2kuW",
+        "instagram": "https://link.coupang.com/a/jRUlVOxuiy",
+        "facebook": "https://link.coupang.com/a/jRUlXZEydg",
+        "tiktok": "https://link.coupang.com/a/jRUl0dQSHY",
+        "threads": "https://link.coupang.com/a/jRUl2GWv6G"
+      },
+      "publish_at": "2027-01-07T17:50+09:00"
+    },
     {
       "no": 111,
       "name": "받침 없이 뜨는 자기부상 지구본",
