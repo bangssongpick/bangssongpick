@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2027. 01. 01. 17:16:56)
+// 자동 등록 도구로 갱신한 파일 (2027. 01. 01. 22:17:31)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 114,
+      "name": "지나가며 세우는 자동 도미노 기차",
+      "cat": "완구·취미",
+      "desc": "",
+      "img": "images/114.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jXvcQVrGQS",
+        "youtube": "https://link.coupang.com/a/jXvcTd6oy4",
+        "instagram": "https://link.coupang.com/a/jXvcVBPkUS",
+        "facebook": "https://link.coupang.com/a/jXvcXWndAW",
+        "tiktok": "https://link.coupang.com/a/jXvc0pR9uC",
+        "threads": "https://link.coupang.com/a/jXvc2U1cVE"
+      },
+      "publish_at": "2027-01-09T17:50+09:00"
+    },
     {
       "no": 113,
       "name": "연기 비눗방울 스틱",
