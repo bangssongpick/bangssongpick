@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2026. 12. 29. 13:26:23)
+// 자동 등록 도구로 갱신한 파일 (2027. 01. 01. 17:16:56)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 113,
+      "name": "연기 비눗방울 스틱",
+      "cat": "완구·취미",
+      "desc": "",
+      "img": "images/113.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jW9VuF11rg",
+        "youtube": "https://link.coupang.com/a/jW9Vxe7Ps4",
+        "instagram": "https://link.coupang.com/a/jW9VzAinEi",
+        "facebook": "https://link.coupang.com/a/jW9VC0oNhI",
+        "tiktok": "https://link.coupang.com/a/jW9VFnOCJM",
+        "threads": "https://link.coupang.com/a/jW9VHQOpQy"
+      },
+      "publish_at": "2027-01-08T17:50+09:00"
+    },
     {
       "no": 112,
       "name": "손잡이 돌리는 사과 껍질 필러",
