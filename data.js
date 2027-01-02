@@ -1,4 +1,4 @@
-// 자동 등록 도구로 갱신한 파일 (2027. 01. 02. 12:20:58)
+// 자동 등록 도구로 갱신한 파일 (2027. 01. 02. 22:22:50)
 window.SITE = {
   "brand": {
     "name": "뱅쏭픽",
@@ -6,6 +6,23 @@ window.SITE = {
     "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
   },
   "products": [
+    {
+      "no": 116,
+      "name": "컵 없이 입 헹구는 1080도 회전 수도꼭지 연장탭",
+      "cat": "생활",
+      "desc": "",
+      "img": "images/116.png",
+      "status": "hidden",
+      "links": {
+        "default": "https://link.coupang.com/a/jZaB6WF0Wi",
+        "youtube": "https://link.coupang.com/a/jZaB9iieFo",
+        "instagram": "https://link.coupang.com/a/jZaCbML4TI",
+        "facebook": "https://link.coupang.com/a/jZaCemoEWy",
+        "tiktok": "https://link.coupang.com/a/jZaCgBcvx6",
+        "threads": "https://link.coupang.com/a/jZaCjvAW5s"
+      },
+      "publish_at": "2027-01-11T17:50+09:00"
+    },
     {
       "no": 115,
       "name": "펭귄이 줄 서서 오르는 계단 미끄럼틀 장난감",
